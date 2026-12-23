@@ -15,7 +15,7 @@ Aplicación Android de ciberseguridad educativa con capacidades de Red Team y Bl
 - Kotlin
 - Android SDK
 - Material Design 3
-- ESP32 (Arduino)  
+- ESP32 (Arduino)   
 - TCP/IP Sockets
 
 ## 📥 Instalación
