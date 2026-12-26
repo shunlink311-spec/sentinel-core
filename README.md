@@ -4,7 +4,7 @@ Aplicación Android de ciberseguridad educativa con capacidades de Red Team y Bl
 
 ## 📱 Características
 
-- ✅ **Red Team**: Simulación de ataques (Deauth, Captive Portal, Packet Flood)
+- ✅ **Red Team**: Simulación de.  ataques (Deauth, Captive Portal, Packet Flood)
 - ✅ **Blue Team**: Sistema de defensa en tiempo real (Firewall, IDS/IPS, Anti-Deauth)
 - ✅ **Registro de Eventos**: Historial completo de ataques y defensas
 - ✅ **Integración ESP32**: Control de hardware externo
