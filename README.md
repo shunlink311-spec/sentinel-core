@@ -31,7 +31,7 @@ git clone https://github.com/tuusuario/sentinel-core.git
 
 4. Ejecuta en tu dispositivo Android
 
-## 🎯 Uso
+## 🎯 Uso 
 
 1. Inicia sesión en la app
 2. Conecta tu ESP32 (opcional)
